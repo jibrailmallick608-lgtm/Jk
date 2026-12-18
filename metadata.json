@@ -1,0 +1,6 @@
+{
+  "name": "KuroWall",
+  "description": "A dark-themed 4K anime wallpaper app with curated categories, real-time search, favorites, and instant download, share, and wallpaper setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

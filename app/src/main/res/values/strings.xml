@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KuroWall</string>
+    <string name="nav_wallpaper">Wallpaper</string>
+    <string name="nav_category">Category</string>
+    <string name="nav_favorite">Favorite</string>
+    <string name="search_hint">Search anime, 4K, Naruto, cyber…</string>
+    <string name="refresh_action">Refresh</string>
+    <string name="download_action">Download</string>
+    <string name="set_wallpaper_action">Set Wallpaper</string>
+    <string name="share_action">Share</string>
+    <string name="favorite_action">Favorite</string>
+    <string name="unfavorite_action">Favorited</string>
+</resources>
